@@ -45,7 +45,9 @@ Each `case-studies/data/*.json` has `cat` (top-level category) and `tags` (sub-f
 
 ## Screenshots
 
-_Screenshots coming soon._
+![Home page headline with quote and WhatsApp buttons](docs/screenshots/home.png)
+
+![Pricing page with three package tiers](docs/screenshots/pricing.png)
 
 ## Setup / Quick Start
 
