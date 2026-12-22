@@ -20,3 +20,6 @@ markdown
 # Local secrets must never be served
 .env*
 .dev.vars*
+
+# README screenshots
+/docs/screenshots
